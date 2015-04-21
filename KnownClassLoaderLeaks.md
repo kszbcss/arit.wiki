@@ -12,3 +12,6 @@
 # Axis 1.x #
 
   * [AXIS-2674](https://issues.apache.org/jira/browse/AXIS-2674): Affects all applications using Axis 1.4.
+
+# JDK 6 #
+* http://bugs.java.com/bugdatabase/view_bug.do?bug_id=6916498
