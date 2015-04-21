@@ -13,6 +13,7 @@
   * Jetty
   * WebSphere 6.1
   * WebSphere 7.0 (>= 7.0.0.7 because Plexus is impacted by PK86109)
+  * WebSphere 8.5
 
 # Recognized resources #
 
