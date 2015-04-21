@@ -1,3 +1,4 @@
+[[Home|]]
   * Getting started
     * [[Introduction|GettingStarted]]
     * [[Installing Arit|Installation]]
