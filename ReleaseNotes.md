@@ -1,3 +1,10 @@
+# Release notes for 0.8.0 #
+
+* Refactored arit module API for simplicity
+* Fix nullpointer on IBM JRE >= 7.0.7
+* Hide resources linked by weak or soft references from default view and add an 'all resources' view.
+* Add "leaks only" link to show only the stopped applications.
+
 # Release notes for 0.7.4 #
 
 Minor change to add the module/classloader ID to the HTML report.
