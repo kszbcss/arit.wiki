@@ -2,8 +2,8 @@
 
   * Sun 1.5
   * Sun 1.6
-  * IBM 1.5
   * IBM 1.6
+  * IBM 1.7
   * Apache Harmony 1.5
   * Apache Harmony 1.6
 
@@ -11,7 +11,6 @@
 
   * Tomcat
   * Jetty
-  * WebSphere 6.1
   * WebSphere 7.0 (>= 7.0.0.7 because Plexus is impacted by PK86109)
   * WebSphere 8.5
 
